@@ -8,7 +8,7 @@
 @endpush
 
 
-<!-- Hero Section -->
+<!-- Hero Section page -->
 <section class="hero-section">
     <div class="container text-center">
         <h1 class="display-4 fw-bold mb-4 text-primary">
