@@ -1,0 +1,245 @@
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #2980b9;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .navbar-brand {
+            font-weight: bold;
+            color: var(--primary-color) !important;
+        }
+        
+        .navbar-nav .nav-link {
+           color: #000000 !important;
+            font-weight: normal !important; 
+            transition: color 0.3s ease;
+        }
+        
+        .navbar-nav .nav-link:hover {
+            color: var(--secondary-color) !important; 
+            font-weight: normal !important; 
+        }
+        
+        .navbar-nav .nav-link.active{
+            color: var(--secondary-color) !important;
+            font-weight: 500;
+        }
+        
+        .page-header {
+            background: linear-gradient(135deg, #ffffff 0%, #ffffff 100%);
+            padding: 60px 0 40px;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .page-header::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 0;
+            right: 0;
+            height: 15px;
+            background: linear-gradient(to bottom, 
+                rgba(0,0,0,0.1) 0%, 
+                rgba(0,0,0,0.05) 20%, 
+                rgba(0,0,0,0) 100%);
+            z-index: -1;
+            border-radius: 0 0 50% 50%;
+        }
+        
+        .about-container {
+            min-height: 60vh;
+        }
+        
+        .about-sms-section {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            margin-bottom: 40px;
+        }
+        
+        .sms-points-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            height: fit-content;
+        }
+        
+        .sms-points-card h4 {
+            color: var(--primary-color);
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid var(--secondary-color);
+        }
+        
+        .sms-points-list {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 0;
+        }
+        
+        .sms-points-list li {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .sms-points-list i {
+            color: var(--secondary-color);
+            font-size: 1.3rem;
+            margin-right: 15px;
+            margin-top: 3px;
+            min-width: 30px;
+            text-align: center;
+        }
+        
+        .sms-points-list strong {
+            color: var(--primary-color);
+            display: block;
+            margin-bottom: 5px;
+            font-size: 1rem;
+        }
+        
+        .sms-points-list span {
+            color: #555;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            display: block;
+        }
+        
+        .about-content {
+            line-height: 1.8;
+            color: #555;
+        }
+        
+        .about-content p {
+            margin-bottom: 20px;
+        }
+        
+        .section-heading {
+            color: var(--primary-color);
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid var(--secondary-color);
+        }
+        
+        footer {
+            background-color: var(--primary-color);
+            margin-top: 60px;
+        }
+        
+        .footer-contact {
+            text-align: right;
+        }
+        
+        .footer-about {
+            text-align: left;
+        }
+        
+        .footer-about ,
+        .footer-contact {
+            margin-bottom: 15px;
+            color: white;
+        }
+        
+        .footer-about p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.9rem;
+            line-height: 1.5;
+            margin-bottom: 0;
+        }
+        
+        .footer-contact ul {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 0;
+        }
+        
+        .footer-contact li {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+        
+        .footer-contact i {
+            width: 20px;
+            text-align: center;
+            margin-right: 10px;
+        }
+        
+        .mission-statement {
+            background-color: #f0f7ff;
+            border-left: 4px solid var(--secondary-color);
+            padding: 25px;
+            border-radius: 0 10px 10px 0;
+            margin: 30px 0;
+        }
+        
+        .mission-statement h5 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .right-column-container {
+            position: sticky;
+            top: 100px;
+            height: fit-content;
+        }
+        
+        @media (max-width: 768px) {
+            .page-header {
+                padding: 40px 0 30px;
+            }
+            
+            .about-sms-section {
+                padding: 25px 20px;
+            }
+            
+            .sms-points-card {
+                margin-top: 30px;
+                padding: 30px 20px;
+            }
+            
+            .footer-about,
+            .footer-contact {
+                text-align: center;
+                margin-top: 20px;
+            }
+            
+            .mission-statement {
+                padding: 20px;
+            }
+            
+            .right-column-container {
+                position: static;
+                margin-top: 30px;
+            }
+            
+            .sms-points-list li {
+                margin-bottom: 18px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .section-heading {
+                font-size: 1.5rem;
+            }
+            
+            .sms-points-card {
+                padding: 25px 15px;
+            }
+            
+            .sms-points-list i {
+                font-size: 1.2rem;
+            }
+        }
+  

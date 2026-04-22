@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: linear-gradient(135deg, #e0e7ff 0%, #f3f4f6 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.new-auth-container {
+    width: 100%;
+    max-width: 600px;
+}
+
+.new-auth-card {
+    background: white;
+    border-radius: 20px;
+    padding: 3rem 3.5rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.new-auth-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.new-auth-header h1 {
+    font-size: 2.25rem;
+    color: #2d3748;
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+}
+
+.new-auth-header p {
+    color: #9ca3af;
+    font-size: 1rem;
+}
+
+.new-alert {
+    padding: 1rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.new-alert-error {
+    background: #fee;
+    border: 1px solid #fcc;
+    color: #c33;
+}
+
+.new-alert p {
+    margin: 0.25rem 0;
+    font-size: 0.9rem;
+}
+
+.new-auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+}
+
+.new-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.new-form-group label {
+    font-weight: 500;
+    color: #4b5563;
+    font-size: 0.95rem;
+}
+
+.new-input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.new-input-icon {
+    position: absolute;
+    left: 0;
+    width: 50px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6b7280;
+    background: #f9fafb;
+    border-right: 1px solid #e5e7eb;
+    border-radius: 10px 0 0 10px;
+}
+
+.new-input-wrapper input {
+    width: 100%;
+    padding: 1rem 1.25rem 1rem 65px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s;
+    background: white;
+}
+
+.new-input-wrapper input::placeholder {
+    color: #9ca3af;
+}
+
+.new-input-wrapper input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.new-form-checkbox {
+    display: flex;
+    align-items: center;
+    margin-top: -0.5rem;
+}
+
+.new-form-checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    color: #6b7280;
+    font-size: 0.95rem;
+}
+
+.new-form-checkbox input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #3b82f6;
+}
+
+.new-btn-submit {
+    padding: 1rem;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.new-btn-submit:hover {
+    background: #2563eb;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
+}
+
+.new-btn-submit:active {
+    transform: translateY(0);
+}
+
+.new-auth-footer {
+    text-align: center;
+    margin-top: 2.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid #e5e7eb;
+}
+
+.new-auth-footer p {
+    color: #9ca3af;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .new-auth-card {
+        padding: 2rem;
+    }
+    
+    .new-auth-header h1 {
+        font-size: 1.75rem;
+    }
+    
+    .new-input-wrapper input {
+        padding-left: 60px;
+    }
+}
+
+
+.back-link {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.back-link a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #6b7280;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: all 0.3s;
+}
+
+.back-link a:hover {
+    color: #3b82f6;
+}
+
+.back-link a svg {
+    transition: transform 0.3s;
+}
+
+.back-link a:hover svg {
+    transform: translateX(-3px);
+}

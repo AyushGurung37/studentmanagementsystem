@@ -1,0 +1,225 @@
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #2980b9;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+        }
+        
+        .navbar-brand {
+            font-weight: bold;
+            color: var(--primary-color) !important;
+        }
+        
+        /*Navbar links - Black normal text by default, blue on hover only */
+        .navbar-nav .nav-link {
+            color: #000000 !important; /* Pure black */
+            font-weight: normal !important; /* Normal text (not bold) */
+            transition: color 0.3s ease;
+        }
+         
+        .navbar-nav .nav-link:hover {
+            color: var(--secondary-color) !important; /* Blue on hover */
+            font-weight: normal !important; /* Stay normal on hover */
+        }
+        
+        .navbar-nav .nav-link.active{
+            color: var(--secondary-color) !important;
+            font-weight: 500;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, #ffffff 0%, #ffffff 100%);
+            padding: 80px 0;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-section::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 0;
+            right: 0;
+            height: 15px;
+            background: linear-gradient(to bottom, 
+                rgba(0,0,0,0.1) 0%, 
+                rgba(0,0,0,0.05) 20%, 
+                rgba(0,0,0,0) 100%);
+            z-index: -1;
+            border-radius: 0 0 50% 50%;
+        }
+        
+        .feature-card {
+            border: none;
+            border-radius: 10px;
+            transition: transform 0.3s;
+            height: 100%;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 15px;
+        }
+        
+        .login-section {
+            background-color: #f8f9fa;
+        }
+        
+        .login-btn {
+            min-width: 150px;
+            padding: 12px 0;
+        }
+
+        .about-section {
+            background-color: #fff;
+        }
+        
+        .contact-info li {
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            background-color: var(--primary-color);
+        }
+        
+        .footer-contact {
+            text-align: right;
+        }
+        
+        .footer-about {
+            text-align: left;
+        }
+        
+        .footer-about h5,
+        .footer-contact h5 {
+            margin-bottom: 15px;
+            color: white;
+        }
+        
+        .footer-about p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.9rem;
+            line-height: 1.5;
+            margin-bottom: 0;
+        }
+        
+        .footer-contact ul {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 0;
+        }
+        
+        .footer-contact li {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+        
+        .footer-contact i {
+            width: 20px;
+            text-align: center;
+            margin-right: 10px;
+        }
+        
+        /* Why SMS section styles */
+        .why-sms-paragraph {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            height: 100%;
+        }
+        
+        .why-sms-points {
+            padding-left: 30px;
+        }
+        
+        .why-sms-points li {
+            margin-bottom: 25px;
+            position: relative;
+        }
+        
+        .why-sms-points li i {
+            position: absolute;
+            left: -30px;
+            top: 2px;
+        }
+        
+        /* Simple login button styles */
+        .login-card {
+            border: none;
+            background: white;
+            border-radius: 50px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            padding: 40px 30px;
+            text-align: center;
+            transition: transform 0.3s;
+            height: 100%;
+        }
+        
+        .login-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .login-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        
+        .login-title {
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .login-description {
+            color: #6c757d;
+            margin-bottom: 30px;
+            font-size: 0.95rem;
+        }
+        
+        
+        @media (max-width: 768px) {
+            .hero-section {
+                padding: 40px 0;
+            }
+            
+            .display-4 {
+                font-size: 2rem;
+            }
+            
+            .why-sms-points {
+                padding-left: 0;
+                margin-top: 30px;
+            }
+            
+            .why-sms-points li i {
+                position: static;
+                margin-right: 10px;
+            }
+            
+            .login-card {
+                margin-bottom: 30px;
+            }
+            
+            .footer-about,
+            .footer-contact {
+                text-align: center;
+                margin-top: 20px;
+            }
+            
+            .about-sms-card {
+                padding: 30px 20px;
+            }
+        }
